@@ -150,10 +150,6 @@ uvicorn main:app --reload
 
 ---
 
-## 🙌 Author
-
-Made with passion for security and backend systems by Suryansh Sharma  
-Feel free to connect on [LinkedIn](https://www.linkedin.com/in/suryansh-sharmaseven/) or raise an issue or PR.
 
 ---
 
