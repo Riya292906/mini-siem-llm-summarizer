@@ -111,13 +111,9 @@ mini-siem-api/
 
 ## 🚀 Getting Started Locally
 
-1. Clone this repo
-```bash
-git clone https://github.com/Suryansh-7s/mini-siem-api.git
-cd mini-siem-api
-```
 
-2. Create a virtual environment
+
+1. Create a virtual environment
 ```bash
 python -m venv venv
 .\venv\Scripts\Activate.ps1
@@ -128,7 +124,7 @@ python -m venv venv
 pip install -r requirements.txt
 ```
 
-4. Run the app
+3. Run the app
 ```bash
 uvicorn main:app --reload
 ```
