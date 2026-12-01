@@ -153,4 +153,4 @@ uvicorn main:app --reload
 
 ---
 
-🌟 If you found this project useful or interesting, consider starring the repo! 💫
+
